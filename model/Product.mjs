@@ -5,9 +5,9 @@ export class Product {
     this.name = name;
   }
 
-  filterAndSetVariants(variants) {
-    this.variants = variants.filter((variant) => {
-      return variant.product.id === this.id;
+  filterAndSetVariants(allVariants) {
+    this.variants = allVariants.filter((variant) => {
+      return variant.product === this;
     });
   }
 
