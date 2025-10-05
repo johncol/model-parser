@@ -1,0 +1,4 @@
+[
+  {"promo_id":"PR10","type":"PERCENT_OFF","value":10,"applies_to":"PRODUCT","target_id":"p1001"},
+  {"promo_id":"SHIPFREE","type":"FREE_SHIPPING","threshold_cents":3000}
+]

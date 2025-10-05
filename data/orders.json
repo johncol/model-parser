@@ -1,0 +1,14 @@
+[
+  {
+    "order_id":"o5001",
+    "customer":{"id":"c1","email":"a@example.com","tier":"STANDARD"},
+    "lines":[{"variant_id":"v2001","qty":1},{"variant_id":"v2003","qty":2}],
+    "shipping_cents":500
+  },
+  {
+    "order_id":"o5002",
+    "customer":{"id":"c2","email":"b@example.com","tier":"VIP"},
+    "lines":[{"variant_id":"v2002","qty":1}],
+    "shipping_cents":500
+  }
+]

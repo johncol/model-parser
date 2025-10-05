@@ -1,0 +1,5 @@
+variant_id,product_id,option,color,size,price_cents,inventory
+v2001,p1001,standard,black,M,1999,10
+v2002,p1001,standard,black,L,1999,0
+v2003,p1002,standard,navy,OS,1499,25
+v2004,p1003,standard,navy,NA,3566,0
